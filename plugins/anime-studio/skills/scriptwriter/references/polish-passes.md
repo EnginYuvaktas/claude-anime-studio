@@ -2,7 +2,7 @@
 
 Run in this order; each pass looks for one kind of problem.
 
-1. **Structure.** Hook keeps the title's promise; every beat/chapter has a payoff or a change; open loops close in order; climax/payoff lands where planned; CTA or button follows directly.
+1. **Structure.** The five answers of `story-engine.md` still hold; beats join with "because" or "but". Hook keeps the title's promise; every beat/chapter has a payoff or a change; open loops close in order; climax/payoff lands where planned; CTA or button follows directly.
 2. **Retention / emotion.** Mark the moments where a viewer could leave (long explanation, repeated point, no change for 30 s) and add a turn, an image, a question or a cut. For narrative: does tension rise until the peak?
 3. **Read aloud & timing.** Read every spoken line aloud (or at speaking pace). Trim tongue-twisters, long clauses, stacked numbers. Total the timing per section against the target. Leave pauses where the picture needs room.
 4. **Slop & repetition.** Remove filler and AI-ish phrasing; vary repeated words and sentence openings.
@@ -20,5 +20,7 @@ Run in this order; each pass looks for one kind of problem.
 - [ ] Visual cue at least every ~10 s of speech
 - [ ] One primary CTA, bridged
 - [ ] Timing table adds up to the target
+- [ ] Conflict, feeling and last beat can each be said in one sentence; the ending survives "so what?"
+- [ ] Real footage: every used second was checked, every count made at full size, recreated scenes labelled
 - [ ] Assumptions listed
 - [ ] No placeholders, no unverified facts

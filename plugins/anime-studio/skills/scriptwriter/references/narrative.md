@@ -9,6 +9,8 @@ From theneoai screenwriter, ailabs-393 story template, and standard screenwritin
 3. What **opposes** them, and why does it believe it's right? (A storm or a deadline counts; give it rules.)
 4. Where is the **tension** in each scene? If you can't name it, the scene isn't ready.
 
+These gates come after the idea gate in `story-engine.md`. If the idea has no conflict, no scene work will save it.
+
 ## Structures by length
 
 | Length | Shape |
@@ -43,7 +45,7 @@ Screenplay convention:
 ```
 INT. CLOCK SHOP - NIGHT
 
-Rain against the window. MIRA (10) presses her ear to the old clock.
+Rain against the window. MIRA presses her ear to the old clock.
 
                     MIRA
           It stopped at the same minute again.
@@ -64,6 +66,9 @@ Slug line (INT./EXT. PLACE - TIME) · present-tense action, only what can be see
 | Ticking-clock confusion | set the deadline early, refer back, honour it at the climax |
 | Unmotivated antagonist | give them a reason they believe in |
 | Lesson stated in a speech | the character's choice shows the lesson |
+| Hero reaches the goal at the first try | the obstacle is stronger than the hero; the first attempt fails and costs something |
+| Beats joined by "and then" | join them with "because" or "but", or cut the beat |
+| The ending gets "so what?" | write the last beat first and plant it |
 | Coincidence solves the problem | the resolution comes from the protagonist's action or growth |
 | Too many characters for the length | ≤2–3 speaking characters per minute of short film |
 | First-draft perfectionism | draft fast, fix in passes |

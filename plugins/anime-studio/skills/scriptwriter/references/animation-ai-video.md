@@ -7,6 +7,8 @@ Our own lessons (our Mira & Kubi kids series and anime shorts — see the `anime
 - One beat = one shot = one visible action, usually 3–10 s. Long scenes are written as consecutive parts that continue each other (shot by Extend in Higgsfield).
 - Give each beat its length in seconds; prompts follow our length, not the model's maximum.
 - Mark which beats continue the previous one (same place, same moment ⇒ Extend) and which start fresh (new place or time ⇒ a transition joins them).
+- Something moves in the first second. Characters or animals told to "wait" or "stand" look like a photograph: give them a small action (shift weight, turn the head, scrape the ground).
+- Say who stays in the frame for the whole clip, or the main figure may run out of it.
 - One runner per shot; two characters meeting is a cut, not a single wide shot.
 - Write one or two showpiece moments (sakuga) at the peak; the rest is calm and readable. Target ~30 % moving-camera shots, ~70 % calm.
 
@@ -31,6 +33,13 @@ From the finished script, extract and hand over:
 - No written text in the picture (signs, screens, titles are overlays in the edit).
 - Keep screen direction and the 180° line consistent; props keep their state across shots.
 - No real people, brands, flags or recognisable franchise characters; for contests check the rules checklist.
+
+## Recreated scenes between real footage
+
+- Describe the camera that filmed the real part (tripod, long lens, from a car, flat midday light), and use a real frame as the reference picture. Avoid beauty words.
+- Match colour, sharpness, grain and frame rate in the edit, then look at every cut between real and generated pictures.
+- Dust, smoke and water: say where it starts, how high it goes and which way it drifts, or it rises like an explosion and hides everything.
+- Label the scene on screen as an illustration for its whole length.
 
 ## Kids' series
 

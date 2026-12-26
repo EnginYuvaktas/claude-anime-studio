@@ -1,7 +1,7 @@
 {
   "name": "anime-studio",
   "description": "Write and produce AI-generated anime and animated shorts: a studio pipeline with lessons from real productions, plus a compiled scriptwriter.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": { "name": "EnginYuvaktas" },
   "repository": "https://github.com/EnginYuvaktas/claude-anime-studio",
   "license": "MIT",

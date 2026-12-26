@@ -6,6 +6,9 @@
 Working title:            Length:        Audience:        Tone:        Goal:
 Premise (1 sentence):
 Promise / dramatic question:
+Conflict:            Feeling (one word):
+Obstacle, stronger than the hero because:
+Last beat (planted at):
 Hook options: 1) …  2) …  3) …
 Beats:
   1. 0:00–0:05  …

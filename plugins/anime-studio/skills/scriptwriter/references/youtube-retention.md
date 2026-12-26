@@ -48,7 +48,7 @@ Listicles: save the strongest item for last (or count down to it). Reviews: teas
 
 ## Length
 
-~150 spoken words/minute for English: 3–5 min ≈ 450–750 words, 7–12 min ≈ 1,050–1,800, 15–30 min ≈ 2,250–4,500. Turkish words are longer: start from ~110–130 words/minute *(estimate, calibrate by reading aloud)*. Children's content: slower, add pauses.
+~150 spoken words/minute for English: 3–5 min ≈ 450–750 words, 7–12 min ≈ 1,050–1,800, 15–30 min ≈ 2,250–4,500. Turkish words are longer, so count syllables: a calm narrator speaks ~5.4 syllables/second, roughly 120 words/minute (syllables measured on our narration; the same voice speaks English at ~3 words/second, faster than the 150 above). Measure your own voice once and use that number. Children's content: slower, add pauses.
 
 ## Short-form (under ~60–90 s)
 
